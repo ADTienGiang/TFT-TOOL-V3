@@ -1,0 +1,175 @@
+[
+  {
+    "id": "set19-jinx-fast8",
+    "name": "Fast 8 Jinx + Leona Carry",
+    "playstyle": "fast8",
+    "target_level": 8,
+    "min_gold": 10,
+    "econ": "fixed",
+    "notes": "Lên 8 ở 4-2, roll tìm Jinx 2* và hàng tank 4 vàng.",
+    "units": [
+      {
+        "champion": "Leona",
+        "row": 0,
+        "col": 3,
+        "copies": 3,
+        "priority": 1,
+        "items": [
+          "DA_GargoyleStoneplate",
+          "DA_WarmogsArmor",
+          "DA_BrambleVest"
+        ]
+      },
+      {
+        "champion": "Garen",
+        "row": 0,
+        "col": 2,
+        "copies": 3,
+        "priority": 2,
+        "items": [
+          "DA_SunfireCape"
+        ]
+      },
+      {
+        "champion": "Zac",
+        "row": 0,
+        "col": 4,
+        "copies": 3,
+        "priority": 2,
+        "items": [
+          "DA_IonicSpark"
+        ]
+      },
+      {
+        "champion": "Thresh",
+        "row": 0,
+        "col": 5,
+        "copies": 3,
+        "priority": 2,
+        "items": []
+      },
+      {
+        "champion": "Jinx",
+        "row": 3,
+        "col": 0,
+        "copies": 3,
+        "priority": 1,
+        "items": [
+          "DA_GuinsoosRageblade",
+          "DA_InfinityEdge",
+          "DA_LastWhisper"
+        ]
+      },
+      {
+        "champion": "Ahri",
+        "row": 3,
+        "col": 6,
+        "copies": 3,
+        "priority": 2,
+        "items": [
+          "DA_SpearOfShojin",
+          "DA_JeweledGauntlet"
+        ]
+      },
+      {
+        "champion": "Mel",
+        "row": 3,
+        "col": 5,
+        "copies": 3,
+        "priority": 2,
+        "items": []
+      },
+      {
+        "champion": "Janna",
+        "row": 3,
+        "col": 3,
+        "copies": 1,
+        "priority": 3,
+        "items": []
+      }
+    ]
+  },
+  {
+    "id": "set19-kaisa-reroll",
+    "name": "Slow Roll 7 Kai'Sa + Braum",
+    "playstyle": "reroll",
+    "target_level": 7,
+    "min_gold": 50,
+    "econ": "slow_roll",
+    "notes": "Giữ trên 50 vàng ở cấp 7 slow roll Kai'Sa 3* & Braum 3*.",
+    "units": [
+      {
+        "champion": "Braum",
+        "row": 0,
+        "col": 3,
+        "copies": 9,
+        "priority": 1,
+        "items": [
+          "DA_WarmogsArmor",
+          "DA_DragonsClaw",
+          "DA_BrambleVest"
+        ]
+      },
+      {
+        "champion": "Amumu",
+        "row": 0,
+        "col": 2,
+        "copies": 3,
+        "priority": 2,
+        "items": [
+          "DA_SunfireCape"
+        ]
+      },
+      {
+        "champion": "Swain",
+        "row": 0,
+        "col": 4,
+        "copies": 3,
+        "priority": 2,
+        "items": [
+          "DA_Evenshroud"
+        ]
+      },
+      {
+        "champion": "Ekko",
+        "row": 1,
+        "col": 1,
+        "copies": 3,
+        "priority": 2,
+        "items": []
+      },
+      {
+        "champion": "Kai'Sa",
+        "row": 3,
+        "col": 6,
+        "copies": 9,
+        "priority": 1,
+        "items": [
+          "DA_SpearOfShojin",
+          "DA_InfinityEdge",
+          "DA_GiantSlayer"
+        ]
+      },
+      {
+        "champion": "Senna",
+        "row": 3,
+        "col": 5,
+        "copies": 3,
+        "priority": 2,
+        "items": [
+          "DA_LastWhisper"
+        ]
+      },
+      {
+        "champion": "Syndra",
+        "row": 3,
+        "col": 0,
+        "copies": 3,
+        "priority": 2,
+        "items": [
+          "DA_Morellonomicon"
+        ]
+      }
+    ]
+  }
+]

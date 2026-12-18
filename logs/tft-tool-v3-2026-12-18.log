@@ -1,0 +1,547 @@
+13:48:20 [INFO] tft_v3.capture: Capture backend: DXGI (monitor #1 1920x1080)
+13:48:21 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+13:48:21 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+13:48:23 [INFO] tft_v3.input: [DRY-RUN] click(left) @ (100, 200)
+13:48:23 [INFO] tft_v3.input: [DRY-RUN] drag(fastest) (100,200) -> (300,400)
+13:48:23 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+13:48:24 [INFO] tft_v3.capture: Capture backend: DXGI (monitor #1 1920x1080)
+13:48:24 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+13:48:24 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+13:48:24 [INFO] tft_v3.orchestrator: Hotkeys active: {'toggle_roll': 'f3', 'all_in': 'f4', 'board_flip': 'f5', 'decoy': 'f6', 'scout': 'f7', 'item_equip': 'f8', 'deploy_comp': 'f9', 'kill': 'f12'}
+13:48:24 [INFO] tft_v3.board: Decoy countdown watcher started
+13:48:24 [INFO] tft_v3.desktop: Embedded UI server listening on http://127.0.0.1:53664/
+13:48:25 [INFO] tft_v3.orchestrator: Shutting down AppOrchestrator...
+13:48:25 [INFO] tft_v3.roller: AutoRoll stopped: Thoát ứng dụng
+13:48:25 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+13:48:26 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+13:48:51 [INFO] tft_v3.input: [DRY-RUN] click(left) @ (100, 200)
+13:48:51 [INFO] tft_v3.input: [DRY-RUN] drag(fastest) (100,200) -> (300,400)
+13:48:51 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+13:48:51 [INFO] tft_v3.capture: Capture backend: DXGI (monitor #1 1920x1080)
+13:48:51 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+13:48:51 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+13:48:51 [INFO] tft_v3.orchestrator: Hotkeys active: {'toggle_roll': 'f3', 'all_in': 'f4', 'board_flip': 'f5', 'decoy': 'f6', 'scout': 'f7', 'item_equip': 'f8', 'deploy_comp': 'f9', 'kill': 'f12'}
+13:48:51 [INFO] tft_v3.board: Decoy countdown watcher started
+13:48:51 [INFO] tft_v3.desktop: Embedded UI server listening on http://127.0.0.1:53674/
+13:48:52 [INFO] tft_v3.orchestrator: Shutting down AppOrchestrator...
+13:48:52 [INFO] tft_v3.roller: AutoRoll stopped: Thoát ứng dụng
+13:48:53 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+13:48:53 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+13:48:54 [INFO] tft_v3.capture: Capture backend: DXGI (monitor #1 1920x1080)
+13:48:54 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+13:48:54 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+13:49:31 [INFO] tft_v3.input: [DRY-RUN] click(left) @ (100, 200)
+13:49:31 [INFO] tft_v3.input: [DRY-RUN] drag(fastest) (100,200) -> (300,400)
+13:49:31 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+13:49:31 [INFO] tft_v3.capture: Capture backend: DXGI (monitor #1 1920x1080)
+13:49:31 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+13:49:31 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+13:49:31 [INFO] tft_v3.orchestrator: Hotkeys active: {'toggle_roll': 'f3', 'all_in': 'f4', 'board_flip': 'f5', 'decoy': 'f6', 'scout': 'f7', 'item_equip': 'f8', 'deploy_comp': 'f9', 'kill': 'f12'}
+13:49:31 [INFO] tft_v3.board: Decoy countdown watcher started
+13:49:31 [INFO] tft_v3.desktop: Embedded UI server listening on http://127.0.0.1:53705/
+13:49:32 [INFO] tft_v3.orchestrator: Shutting down AppOrchestrator...
+13:49:32 [INFO] tft_v3.roller: AutoRoll stopped: Thoát ứng dụng
+13:49:33 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+13:49:33 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+13:49:34 [INFO] tft_v3.capture: Capture backend: DXGI (monitor #1 1920x1080)
+13:49:34 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+13:49:34 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+13:55:56 [INFO] tft_v3.capture: Capture backend: DXGI (monitor #1 1920x1080)
+13:55:56 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+13:55:56 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+13:55:56 [INFO] tft_v3.orchestrator: Hotkeys active: {'toggle_roll': 'f3', 'all_in': 'f4', 'board_flip': 'f5', 'decoy': 'f6', 'scout': 'f7', 'item_equip': 'f8', 'deploy_comp': 'f9', 'kill': 'f12'}
+13:55:56 [INFO] tft_v3.board: Decoy countdown watcher started
+13:55:57 [INFO] tft_v3.desktop: Embedded UI server listening on http://127.0.0.1:53895/
+13:57:18 [INFO] tft_v3.orchestrator: Hotkeys active: {'toggle_roll': 'f3', 'all_in': 'f4', 'board_flip': 'f5', 'decoy': 'f6', 'scout': 'f7', 'item_equip': 'f8', 'deploy_comp': 'f9', 'kill': 'f12'}
+13:59:23 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+13:59:23 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+13:59:45 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+13:59:45 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+14:00:27 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+14:00:28 [INFO] tft_v3.input: [DRY-RUN] click(left) @ (100, 200)
+14:00:28 [INFO] tft_v3.input: [DRY-RUN] drag(fastest) (100,200) -> (300,400)
+14:00:28 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:00:29 [INFO] tft_v3.capture: Capture backend: DXGI (monitor #1 1920x1080)
+14:00:29 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+14:00:29 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+14:00:29 [INFO] tft_v3.orchestrator: Hotkeys active: {'toggle_roll': 'f3', 'all_in': 'f4', 'board_flip': 'f5', 'decoy': 'f6', 'scout': 'f7', 'item_equip': 'f8', 'deploy_comp': 'f9', 'kill': 'f12'}
+14:00:29 [INFO] tft_v3.board: Decoy countdown watcher started
+14:00:29 [INFO] tft_v3.desktop: Embedded UI server listening on http://127.0.0.1:54948/
+14:00:30 [INFO] tft_v3.orchestrator: Shutting down AppOrchestrator...
+14:00:30 [INFO] tft_v3.roller: AutoRoll stopped: Thoát ứng dụng
+14:00:31 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+14:00:31 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+14:01:14 [INFO] tft_v3.capture: Capture backend: DXGI (monitor #1 1920x1080)
+14:01:15 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+14:01:15 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+14:01:15 [INFO] tft_v3.orchestrator: Hotkeys active: {'toggle_roll': 'f3', 'all_in': 'f4', 'board_flip': 'f5', 'decoy': 'f6', 'scout': 'f7', 'item_equip': 'f8', 'deploy_comp': 'f9', 'kill': 'f12'}
+14:01:15 [INFO] tft_v3.board: Decoy countdown watcher started
+14:01:15 [INFO] tft_v3.desktop: Embedded UI server listening on http://127.0.0.1:55059/
+14:03:28 [INFO] tft_v3.roller: AutoRoll started (ALL-IN), targets={'Aurora': 3}
+14:06:25 [INFO] tft_v3.input: [DRY-RUN] click(left) @ (100, 200)
+14:06:25 [INFO] tft_v3.input: [DRY-RUN] drag(fastest) (100,200) -> (300,400)
+14:06:25 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:06:25 [INFO] tft_v3.capture: Capture backend: DXGI (monitor #1 1920x1080)
+14:06:25 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+14:06:25 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+14:06:25 [INFO] tft_v3.orchestrator: Hotkeys active: {'toggle_roll': 'f3', 'all_in': 'f4', 'board_flip': 'f5', 'decoy': 'f6', 'scout': 'f7', 'item_equip': 'f8', 'deploy_comp': 'f9', 'kill': 'f12'}
+14:06:25 [INFO] tft_v3.board: Decoy countdown watcher started
+14:06:25 [INFO] tft_v3.desktop: Embedded UI server listening on http://127.0.0.1:55987/
+14:06:26 [INFO] tft_v3.orchestrator: Shutting down AppOrchestrator...
+14:06:26 [INFO] tft_v3.roller: AutoRoll stopped: Thoát ứng dụng
+14:06:27 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+14:06:27 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+14:06:28 [INFO] tft_v3.capture: Capture backend: DXGI (monitor #1 1920x1080)
+14:06:28 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+14:06:28 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+14:06:28 [INFO] tft_v3.orchestrator: Hotkeys active: {'toggle_roll': 'f3', 'all_in': 'f4', 'board_flip': 'f5', 'decoy': 'f6', 'scout': 'f7', 'item_equip': 'f8', 'deploy_comp': 'f9', 'kill': 'f12'}
+14:06:28 [INFO] tft_v3.board: Decoy countdown watcher started
+14:06:28 [INFO] tft_v3.desktop: Embedded UI server listening on http://127.0.0.1:17835/
+14:07:06 [INFO] tft_v3.capture: Capture backend: DXGI (monitor #1 1920x1080)
+14:07:06 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+14:07:06 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+14:07:06 [INFO] tft_v3.orchestrator: Hotkeys active: {'toggle_roll': 'f3', 'all_in': 'f4', 'board_flip': 'f5', 'decoy': 'f6', 'scout': 'f7', 'item_equip': 'f8', 'deploy_comp': 'f9', 'kill': 'f12'}
+14:07:06 [INFO] tft_v3.board: Decoy countdown watcher started
+14:07:06 [INFO] tft_v3.desktop: Embedded UI server listening on http://127.0.0.1:17835/
+14:08:37 [INFO] tft_v3.roller: AutoRoll started (FIXED), targets={'Aurora': 3}
+14:08:40 [INFO] tft_v3.roller: AutoRoll stopped: Đã tắt bằng hotkey/UI
+14:14:40 [INFO] tft_v3.roller: AutoRoll started (ALL-IN), targets={'Aurora': 9, 'Alistar': 3, 'Locke': 3, 'Mel': 3, 'Pyke': 3}
+14:14:40 [INFO] tft_v3.roller: Đã mua Locke (ô 2, tiến độ 1/3)
+14:14:40 [INFO] tft_v3.roller: Đã mua Aurora (ô 5, tiến độ 1/9)
+14:14:40 [INFO] tft_v3.roller: Đã mua Locke (ô 2, tiến độ 2/3)
+14:14:41 [INFO] tft_v3.roller: Đã mua Aurora (ô 5, tiến độ 2/9)
+14:14:41 [INFO] tft_v3.roller: Đã mua Locke (ô 2, tiến độ 3/3)
+14:14:41 [INFO] tft_v3.roller: Đã mua Aurora (ô 5, tiến độ 3/9)
+14:14:41 [INFO] tft_v3.roller: Đã mua Aurora (ô 5, tiến độ 4/9)
+14:14:41 [INFO] tft_v3.roller: Đã mua Aurora (ô 5, tiến độ 5/9)
+14:14:41 [INFO] tft_v3.roller: Đã mua Aurora (ô 5, tiến độ 6/9)
+14:14:41 [INFO] tft_v3.roller: Đã mua Aurora (ô 5, tiến độ 7/9)
+14:14:42 [INFO] tft_v3.roller: Đã mua Aurora (ô 5, tiến độ 8/9)
+14:14:42 [INFO] tft_v3.roller: Đã mua Aurora (ô 5, tiến độ 9/9)
+14:14:45 [INFO] tft_v3.roller: Đã mua Mel (ô 4, tiến độ 1/3)
+14:14:59 [WARNING] tft_v3.roller: Stopping AutoRoll after 50 unreadable gold reads
+14:17:48 [INFO] tft_v3.input: [DRY-RUN] click(left) @ (100, 200)
+14:17:48 [INFO] tft_v3.input: [DRY-RUN] drag(fastest) (100,200) -> (300,400)
+14:17:48 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:17:49 [INFO] tft_v3.capture: Capture backend: DXGI (monitor #1 1920x1080)
+14:17:49 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+14:17:49 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+14:17:49 [INFO] tft_v3.orchestrator: Hotkeys active: {'toggle_roll': 'f3', 'all_in': 'f4', 'board_flip': 'f5', 'decoy': 'f6', 'scout': 'f7', 'item_equip': 'f8', 'deploy_comp': 'f9', 'kill': 'f12'}
+14:17:49 [INFO] tft_v3.board: Decoy countdown watcher started
+14:17:49 [INFO] tft_v3.desktop: Embedded UI server listening on http://127.0.0.1:57825/
+14:17:50 [INFO] tft_v3.orchestrator: Shutting down AppOrchestrator...
+14:17:50 [INFO] tft_v3.roller: AutoRoll stopped: Thoát ứng dụng
+14:17:50 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+14:17:50 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+14:18:10 [INFO] tft_v3.capture: Capture backend: DXGI (monitor #1 1920x1080)
+14:18:10 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+14:18:11 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+14:18:11 [INFO] tft_v3.orchestrator: Hotkeys active: {'toggle_roll': 'f3', 'all_in': 'f4', 'board_flip': 'f5', 'decoy': 'f6', 'scout': 'f7', 'item_equip': 'f8', 'deploy_comp': 'f9', 'kill': 'f12'}
+14:18:11 [INFO] tft_v3.board: Decoy countdown watcher started
+14:18:11 [INFO] tft_v3.desktop: Embedded UI server listening on http://127.0.0.1:17835/
+14:20:57 [INFO] tft_v3.roller: AutoRoll started (FIXED), targets={'Aurora': 9, 'Alistar': 3, 'Locke': 3, 'Mel': 3, 'Pyke': 3}
+14:21:00 [INFO] tft_v3.roller: AutoRoll stopped: Đã tắt bằng hotkey/UI
+14:21:03 [INFO] tft_v3.roller: AutoRoll started (FIXED), targets={'Aurora': 9, 'Alistar': 3, 'Locke': 3, 'Mel': 3, 'Pyke': 3}
+14:21:03 [INFO] tft_v3.roller: AutoRoll stopped: Đã tắt bằng hotkey/UI
+14:21:05 [INFO] tft_v3.roller: AutoRoll started (FIXED), targets={'Aurora': 9, 'Alistar': 3, 'Locke': 3, 'Mel': 3, 'Pyke': 3}
+14:21:11 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:21:12 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:21:12 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:21:13 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:21:13 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:21:14 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:21:14 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:21:15 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:21:16 [INFO] tft_v3.roller: AutoRoll stopped: Đã tắt bằng hotkey/UI
+14:21:17 [INFO] tft_v3.roller: AutoRoll started (FIXED), targets={'Aurora': 9, 'Alistar': 3, 'Locke': 3, 'Mel': 3, 'Pyke': 3}
+14:21:18 [INFO] tft_v3.roller: AutoRoll stopped: Đã tắt bằng hotkey/UI
+14:21:19 [INFO] tft_v3.roller: AutoRoll started (FIXED), targets={'Aurora': 9, 'Alistar': 3, 'Locke': 3, 'Mel': 3, 'Pyke': 3}
+14:21:21 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:21:21 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:21:22 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:21:22 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:21:23 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:21:23 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:21:24 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:21:24 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:21:27 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:21:28 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:21:28 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:21:29 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:21:29 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:21:41 [WARNING] tft_v3.roller: Stopping AutoRoll after 50 unreadable gold reads
+14:22:54 [INFO] tft_v3.roller: AutoRoll started (ALL-IN), targets={'Aurora': 9, 'Alistar': 3, 'Locke': 3, 'Mel': 3, 'Pyke': 3}
+14:22:54 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:22:55 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:22:55 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:22:56 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:22:56 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:22:57 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:22:57 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:22:58 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:22:58 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:22:59 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:22:59 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:22:59 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:23:00 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:23:00 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:23:01 [INFO] tft_v3.input: [DRY-RUN] drag(human) (564,445) -> (1249,443)
+14:23:01 [INFO] tft_v3.input: [DRY-RUN] drag(human) (1021,444) -> (792,444)
+14:23:01 [INFO] tft_v3.input: [DRY-RUN] drag(human) (1321,515) -> (603,515)
+14:23:01 [INFO] tft_v3.input: [DRY-RUN] drag(human) (723,515) -> (1201,515)
+14:23:01 [INFO] tft_v3.input: [DRY-RUN] drag(human) (1082,515) -> (842,515)
+14:23:01 [INFO] tft_v3.input: [DRY-RUN] drag(human) (1148,593) -> (656,593)
+14:23:01 [INFO] tft_v3.input: [DRY-RUN] drag(human) (1346,667) -> (578,668)
+14:23:01 [INFO] tft_v3.board: Đã đảo bài 7 lượt (146ms)
+14:23:01 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:23:01 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:23:02 [INFO] tft_v3.input: [DRY-RUN] drag(human) (564,445) -> (1249,443)
+14:23:02 [INFO] tft_v3.input: [DRY-RUN] drag(human) (1021,444) -> (792,444)
+14:23:02 [INFO] tft_v3.input: [DRY-RUN] drag(human) (1321,515) -> (603,515)
+14:23:02 [INFO] tft_v3.input: [DRY-RUN] drag(human) (723,515) -> (1201,515)
+14:23:02 [INFO] tft_v3.input: [DRY-RUN] drag(human) (1082,515) -> (842,515)
+14:23:02 [INFO] tft_v3.input: [DRY-RUN] drag(human) (1148,593) -> (656,593)
+14:23:02 [INFO] tft_v3.input: [DRY-RUN] drag(human) (1346,667) -> (578,668)
+14:23:02 [INFO] tft_v3.board: Đã đảo bài 7 lượt (145ms)
+14:23:02 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:23:02 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:23:03 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:23:03 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:23:04 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:23:04 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:23:05 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:23:05 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:23:07 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:23:07 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:23:08 [INFO] tft_v3.orchestrator: Shutting down AppOrchestrator...
+14:23:08 [INFO] tft_v3.roller: AutoRoll stopped: Thoát ứng dụng
+14:23:11 [INFO] tft_v3.capture: Capture backend: DXGI (monitor #1 1920x1080)
+14:23:12 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+14:23:12 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+14:23:12 [INFO] tft_v3.orchestrator: Hotkeys active: {'toggle_roll': 'f3', 'all_in': 'f4', 'board_flip': 'f5', 'decoy': 'f6', 'scout': 'f7', 'item_equip': 'f8', 'deploy_comp': 'f9', 'kill': 'f12'}
+14:23:12 [INFO] tft_v3.board: Decoy countdown watcher started
+14:23:12 [INFO] tft_v3.desktop: Embedded UI server listening on http://127.0.0.1:59390/
+14:23:29 [INFO] tft_v3.orchestrator: Hotkeys active: {'toggle_roll': 'f3', 'all_in': 'f4', 'board_flip': 'f5', 'decoy': 'f6', 'scout': 'f7', 'item_equip': 'f8', 'deploy_comp': 'f9', 'kill': 'f12'}
+14:23:34 [INFO] tft_v3.input: [DRY-RUN] click(left) @ (100, 200)
+14:23:34 [INFO] tft_v3.input: [DRY-RUN] drag(fastest) (100,200) -> (300,400)
+14:23:34 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:23:34 [INFO] tft_v3.capture: Capture backend: DXGI (monitor #1 1920x1080)
+14:23:35 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+14:23:35 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+14:23:35 [INFO] tft_v3.orchestrator: Hotkeys active: {'toggle_roll': 'f3', 'all_in': 'f4', 'board_flip': 'f5', 'decoy': 'f6', 'scout': 'f7', 'item_equip': 'f8', 'deploy_comp': 'f9', 'kill': 'f12'}
+14:23:35 [INFO] tft_v3.board: Decoy countdown watcher started
+14:23:35 [INFO] tft_v3.desktop: Embedded UI server listening on http://127.0.0.1:59612/
+14:23:35 [INFO] tft_v3.orchestrator: Shutting down AppOrchestrator...
+14:23:35 [INFO] tft_v3.roller: AutoRoll stopped: Thoát ứng dụng
+14:23:36 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+14:23:36 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+14:24:10 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+14:25:02 [INFO] tft_v3.input: [DRY-RUN] click(left) @ (100, 200)
+14:25:02 [INFO] tft_v3.input: [DRY-RUN] drag(fastest) (100,200) -> (300,400)
+14:25:02 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:25:03 [INFO] tft_v3.capture: Capture backend: DXGI (monitor #1 1920x1080)
+14:25:03 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+14:25:03 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+14:25:03 [INFO] tft_v3.orchestrator: Hotkeys active: {'toggle_roll': 'f3', 'all_in': 'f4', 'board_flip': 'f5', 'decoy': 'f6', 'scout': 'f7', 'item_equip': 'f8', 'deploy_comp': 'f9', 'kill': 'f12'}
+14:25:03 [INFO] tft_v3.board: Decoy countdown watcher started
+14:25:03 [INFO] tft_v3.desktop: Embedded UI server listening on http://127.0.0.1:59969/
+14:25:04 [INFO] tft_v3.orchestrator: Shutting down AppOrchestrator...
+14:25:04 [INFO] tft_v3.roller: AutoRoll stopped: Thoát ứng dụng
+14:25:05 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+14:25:05 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+14:25:18 [INFO] tft_v3.input: [DRY-RUN] click(left) @ (100, 200)
+14:25:18 [INFO] tft_v3.input: [DRY-RUN] drag(fastest) (100,200) -> (300,400)
+14:25:18 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:25:18 [INFO] tft_v3.capture: Capture backend: DXGI (monitor #1 1920x1080)
+14:25:18 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+14:25:19 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+14:25:19 [INFO] tft_v3.orchestrator: Hotkeys active: {'toggle_roll': 'f3', 'all_in': 'f4', 'board_flip': 'f5', 'decoy': 'f6', 'scout': 'f7', 'item_equip': 'f8', 'deploy_comp': 'f9', 'kill': 'f12'}
+14:25:19 [INFO] tft_v3.board: Decoy countdown watcher started
+14:25:19 [INFO] tft_v3.desktop: Embedded UI server listening on http://127.0.0.1:60016/
+14:25:19 [INFO] tft_v3.orchestrator: Shutting down AppOrchestrator...
+14:25:19 [INFO] tft_v3.roller: AutoRoll stopped: Thoát ứng dụng
+14:25:20 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+14:25:20 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+14:25:33 [INFO] tft_v3.input: [DRY-RUN] click(left) @ (100, 200)
+14:25:33 [INFO] tft_v3.input: [DRY-RUN] drag(fastest) (100,200) -> (300,400)
+14:25:33 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:25:33 [INFO] tft_v3.capture: Capture backend: DXGI (monitor #1 1920x1080)
+14:25:33 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+14:25:33 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+14:25:33 [INFO] tft_v3.orchestrator: Hotkeys active: {'toggle_roll': 'f3', 'all_in': 'f4', 'board_flip': 'f5', 'decoy': 'f6', 'scout': 'f7', 'item_equip': 'f8', 'deploy_comp': 'f9', 'kill': 'f12'}
+14:25:33 [INFO] tft_v3.board: Decoy countdown watcher started
+14:25:34 [INFO] tft_v3.desktop: Embedded UI server listening on http://127.0.0.1:60062/
+14:25:34 [INFO] tft_v3.orchestrator: Shutting down AppOrchestrator...
+14:25:34 [INFO] tft_v3.roller: AutoRoll stopped: Thoát ứng dụng
+14:25:35 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+14:25:35 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+14:25:47 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+14:25:51 [INFO] tft_v3.orchestrator: Shutting down AppOrchestrator...
+14:25:51 [INFO] tft_v3.roller: AutoRoll stopped: Thoát ứng dụng
+14:26:39 [INFO] tft_v3.input: [DRY-RUN] click(left) @ (100, 200)
+14:26:39 [INFO] tft_v3.input: [DRY-RUN] drag(fastest) (100,200) -> (300,400)
+14:26:39 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:26:40 [INFO] tft_v3.capture: Capture backend: DXGI (monitor #1 1920x1080)
+14:26:40 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+14:26:40 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+14:26:40 [INFO] tft_v3.orchestrator: Hotkeys active: {'toggle_roll': 'f3', 'all_in': 'f4', 'board_flip': 'f5', 'decoy': 'f6', 'scout': 'f7', 'item_equip': 'f8', 'deploy_comp': 'f9', 'kill': 'f12'}
+14:26:40 [INFO] tft_v3.board: Decoy countdown watcher started
+14:26:40 [INFO] tft_v3.desktop: Embedded UI server listening on http://127.0.0.1:60208/
+14:26:41 [INFO] tft_v3.orchestrator: Shutting down AppOrchestrator...
+14:26:41 [INFO] tft_v3.roller: AutoRoll stopped: Thoát ứng dụng
+14:26:42 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+14:26:42 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+14:26:59 [INFO] tft_v3.input: [DRY-RUN] click(left) @ (100, 200)
+14:26:59 [INFO] tft_v3.input: [DRY-RUN] drag(fastest) (100,200) -> (300,400)
+14:26:59 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:26:59 [INFO] tft_v3.capture: Capture backend: DXGI (monitor #1 1920x1080)
+14:27:00 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+14:27:00 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+14:27:00 [INFO] tft_v3.orchestrator: Hotkeys active: {'toggle_roll': 'f3', 'all_in': 'f4', 'board_flip': 'f5', 'decoy': 'f6', 'scout': 'f7', 'item_equip': 'f8', 'deploy_comp': 'f9', 'kill': 'f12'}
+14:27:00 [INFO] tft_v3.board: Decoy countdown watcher started
+14:27:00 [INFO] tft_v3.desktop: Embedded UI server listening on http://127.0.0.1:60246/
+14:27:00 [INFO] tft_v3.orchestrator: Shutting down AppOrchestrator...
+14:27:00 [INFO] tft_v3.roller: AutoRoll stopped: Thoát ứng dụng
+14:27:01 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+14:27:01 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+14:27:11 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+14:27:32 [INFO] tft_v3.input: [DRY-RUN] click(left) @ (100, 200)
+14:27:32 [INFO] tft_v3.input: [DRY-RUN] drag(fastest) (100,200) -> (300,400)
+14:27:32 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:27:33 [INFO] tft_v3.capture: Capture backend: DXGI (monitor #1 1920x1080)
+14:27:33 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+14:27:33 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+14:27:33 [INFO] tft_v3.orchestrator: Hotkeys active: {'toggle_roll': 'f3', 'all_in': 'f4', 'board_flip': 'f5', 'decoy': 'f6', 'scout': 'f7', 'item_equip': 'f8', 'deploy_comp': 'f9', 'kill': 'f12'}
+14:27:33 [INFO] tft_v3.board: Decoy countdown watcher started
+14:27:33 [INFO] tft_v3.desktop: Embedded UI server listening on http://127.0.0.1:60302/
+14:27:34 [INFO] tft_v3.orchestrator: Shutting down AppOrchestrator...
+14:27:34 [INFO] tft_v3.roller: AutoRoll stopped: Thoát ứng dụng
+14:27:34 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+14:27:35 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+14:27:49 [INFO] tft_v3.capture: Capture backend: DXGI (monitor #1 1920x1080)
+14:27:49 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+14:27:49 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+14:27:49 [INFO] tft_v3.orchestrator: Hotkeys active: {'toggle_roll': 'f3', 'all_in': 'f4', 'board_flip': 'f5', 'decoy': 'f6', 'scout': 'f7', 'item_equip': 'f8', 'deploy_comp': 'f9', 'kill': 'f12'}
+14:27:49 [INFO] tft_v3.board: Decoy countdown watcher started
+14:27:50 [INFO] tft_v3.desktop: Embedded UI server listening on http://127.0.0.1:60339/
+14:27:59 [INFO] tft_v3.input: [DRY-RUN] click(left) @ (100, 200)
+14:27:59 [INFO] tft_v3.input: [DRY-RUN] drag(fastest) (100,200) -> (300,400)
+14:27:59 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:27:59 [INFO] tft_v3.capture: Capture backend: DXGI (monitor #1 1920x1080)
+14:28:00 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+14:28:00 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+14:28:00 [INFO] tft_v3.orchestrator: Hotkeys active: {'toggle_roll': 'f3', 'all_in': 'f4', 'board_flip': 'f5', 'decoy': 'f6', 'scout': 'f7', 'item_equip': 'f8', 'deploy_comp': 'f9', 'kill': 'f12'}
+14:28:00 [INFO] tft_v3.board: Decoy countdown watcher started
+14:28:00 [INFO] tft_v3.desktop: Embedded UI server listening on http://127.0.0.1:60506/
+14:28:01 [INFO] tft_v3.orchestrator: Shutting down AppOrchestrator...
+14:28:01 [INFO] tft_v3.roller: AutoRoll stopped: Thoát ứng dụng
+14:28:02 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+14:28:02 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+14:28:18 [INFO] tft_v3.roller: AutoRoll started (ALL-IN), targets={'Aurora': 9, 'Alistar': 3, 'Locke': 3, 'Mel': 3, 'Pyke': 3}
+14:28:18 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:28:19 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:28:19 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:28:20 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:28:20 [INFO] tft_v3.input: [DRY-RUN] click(left) @ (100, 200)
+14:28:20 [INFO] tft_v3.input: [DRY-RUN] drag(fastest) (100,200) -> (300,400)
+14:28:20 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:28:20 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:28:21 [INFO] tft_v3.capture: Capture backend: DXGI (monitor #1 1920x1080)
+14:28:21 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:28:21 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+14:28:21 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+14:28:21 [INFO] tft_v3.orchestrator: Hotkeys active: {'toggle_roll': 'f3', 'all_in': 'f4', 'board_flip': 'f5', 'decoy': 'f6', 'scout': 'f7', 'item_equip': 'f8', 'deploy_comp': 'f9', 'kill': 'f12'}
+14:28:21 [INFO] tft_v3.board: Decoy countdown watcher started
+14:28:21 [INFO] tft_v3.desktop: Embedded UI server listening on http://127.0.0.1:60596/
+14:28:21 [INFO] tft_v3.roller: AutoRoll started (ALL-IN), targets={'Aurora': 9, 'Alistar': 3, 'Locke': 3, 'Mel': 3, 'Pyke': 3}
+14:28:21 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:28:22 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:28:22 [INFO] tft_v3.orchestrator: Shutting down AppOrchestrator...
+14:28:22 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:28:22 [INFO] tft_v3.roller: AutoRoll stopped: Thoát ứng dụng
+14:28:22 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:28:22 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+14:28:23 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+14:28:23 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:28:23 [INFO] tft_v3.roller: AutoRoll stopped: Đã tắt bằng hotkey/UI
+14:28:24 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+14:28:25 [INFO] tft_v3.roller: AutoRoll started (FIXED), targets={'Aurora': 9, 'Alistar': 3, 'Locke': 3, 'Mel': 3, 'Pyke': 3}
+14:28:25 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:28:25 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:28:26 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:28:26 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:28:27 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:28:27 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:28:28 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:28:28 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:28:29 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:28:29 [INFO] tft_v3.roller: AutoRoll stopped: Đã tắt bằng hotkey/UI
+14:28:38 [INFO] tft_v3.capture: Capture backend: DXGI (monitor #1 1920x1080)
+14:28:39 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+14:28:39 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+14:28:39 [INFO] tft_v3.orchestrator: Hotkeys active: {'toggle_roll': 'f3', 'all_in': 'f4', 'board_flip': 'f5', 'decoy': 'f6', 'scout': 'f7', 'item_equip': 'f8', 'deploy_comp': 'f9', 'kill': 'f12'}
+14:28:39 [INFO] tft_v3.board: Decoy countdown watcher started
+14:28:39 [INFO] tft_v3.desktop: Embedded UI server listening on http://127.0.0.1:17835/
+14:30:51 [INFO] tft_v3.roller: AutoRoll started (FIXED), targets={'Aurora': 9, 'Alistar': 3, 'Locke': 3, 'Mel': 3, 'Pyke': 3}
+14:30:55 [INFO] tft_v3.roller: AutoRoll stopped: Đã tắt bằng hotkey/UI
+14:31:06 [INFO] tft_v3.roller: AutoRoll started (FIXED), targets={'Aurora': 9, 'Alistar': 3, 'Locke': 3, 'Mel': 3, 'Pyke': 3}
+14:31:09 [INFO] tft_v3.roller: AutoRoll stopped: Đã tắt bằng hotkey/UI
+14:31:10 [INFO] tft_v3.roller: AutoRoll started (ALL-IN), targets={'Aurora': 9, 'Alistar': 3, 'Locke': 3, 'Mel': 3, 'Pyke': 3}
+14:31:12 [INFO] tft_v3.roller: AutoRoll stopped: Đã tắt bằng hotkey/UI
+14:31:33 [INFO] tft_v3.roller: AutoRoll started (ALL-IN), targets={'Aurora': 9, 'Alistar': 3, 'Locke': 3, 'Mel': 3, 'Pyke': 3}
+14:31:38 [INFO] tft_v3.roller: AutoRoll finished: Hết vàng All-in (1g)
+14:36:54 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+14:37:39 [INFO] tft_v3.input: [DRY-RUN] click(left) @ (100, 200)
+14:37:39 [INFO] tft_v3.input: [DRY-RUN] drag(fastest) (100,200) -> (300,400)
+14:37:39 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:37:39 [INFO] tft_v3.capture: Capture backend: DXGI (monitor #1 1920x1080)
+14:37:40 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+14:37:40 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+14:37:40 [INFO] tft_v3.orchestrator: Hotkeys active: {'toggle_roll': 'f3', 'all_in': 'f4', 'board_flip': 'f5', 'decoy': 'f6', 'scout': 'f7', 'item_equip': 'f8', 'deploy_comp': 'f9', 'kill': 'f12'}
+14:37:40 [INFO] tft_v3.board: Decoy countdown watcher started
+14:37:40 [INFO] tft_v3.desktop: Embedded UI server listening on http://127.0.0.1:62376/
+14:37:40 [INFO] tft_v3.orchestrator: Shutting down AppOrchestrator...
+14:37:40 [INFO] tft_v3.roller: AutoRoll stopped: Thoát ứng dụng
+14:37:41 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+14:37:41 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+14:37:53 [INFO] tft_v3.capture: Capture backend: DXGI (monitor #1 1920x1080)
+14:37:53 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+14:37:53 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+14:37:53 [INFO] tft_v3.orchestrator: Hotkeys active: {'toggle_roll': 'f3', 'all_in': 'f4', 'board_flip': 'f5', 'decoy': 'f6', 'scout': 'f7', 'item_equip': 'f8', 'deploy_comp': 'f9', 'kill': 'f12'}
+14:37:53 [INFO] tft_v3.board: Decoy countdown watcher started
+14:37:54 [INFO] tft_v3.desktop: Embedded UI server listening on http://127.0.0.1:17835/
+14:49:19 [INFO] tft_v3.roller: AutoRoll started (FIXED), targets={'Aphelios': 3, 'Yone': 3, 'Alune': 3}
+14:49:19 [WARNING] tft_v3.roller: Game không nhận phím roll (1/3)
+14:49:20 [WARNING] tft_v3.roller: Game không nhận phím roll (2/3)
+14:49:20 [WARNING] tft_v3.roller: Game không nhận phím roll (3/3)
+14:49:25 [INFO] tft_v3.roller: AutoRoll started (FIXED), targets={'Aphelios': 3, 'Yone': 3, 'Alune': 3}
+14:49:25 [INFO] tft_v3.roller: Đã mua Yone (ô 3, tiến độ 1/3)
+14:49:25 [INFO] tft_v3.roller: Đã mua Yone (ô 3, tiến độ 2/3)
+14:49:26 [WARNING] tft_v3.roller: Game không nhận phím roll (1/3)
+14:49:27 [WARNING] tft_v3.roller: Game không nhận phím roll (2/3)
+14:49:27 [INFO] tft_v3.roller: AutoRoll stopped: Đã tắt bằng hotkey/UI
+14:49:30 [INFO] tft_v3.roller: AutoRoll started (FIXED), targets={'Aphelios': 3, 'Yone': 3, 'Alune': 3}
+14:49:30 [WARNING] tft_v3.roller: Game không nhận phím roll (1/3)
+14:49:31 [WARNING] tft_v3.roller: Game không nhận phím roll (2/3)
+14:49:31 [WARNING] tft_v3.roller: Game không nhận phím roll (3/3)
+14:49:34 [INFO] tft_v3.roller: AutoRoll started (FIXED), targets={'Aphelios': 3, 'Yone': 3, 'Alune': 3}
+14:49:35 [WARNING] tft_v3.roller: Game không nhận phím roll (1/3)
+14:49:35 [WARNING] tft_v3.roller: Game không nhận phím roll (2/3)
+14:49:36 [WARNING] tft_v3.roller: Game không nhận phím roll (3/3)
+14:49:36 [INFO] tft_v3.roller: AutoRoll stopped: Đã tắt bằng hotkey/UI
+14:49:37 [INFO] tft_v3.roller: AutoRoll started (FIXED), targets={'Aphelios': 3, 'Yone': 3, 'Alune': 3}
+14:49:37 [WARNING] tft_v3.roller: Game không nhận phím roll (1/3)
+14:49:38 [WARNING] tft_v3.roller: Game không nhận phím roll (2/3)
+14:49:38 [WARNING] tft_v3.roller: Game không nhận phím roll (3/3)
+14:51:47 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+14:53:19 [INFO] tft_v3.roller: AutoRoll started (FIXED), targets={'Aphelios': 3, 'Yone': 3, 'Alune': 3}
+14:53:22 [INFO] tft_v3.roller: AutoRoll stopped: Đã tắt bằng hotkey/UI
+14:53:36 [INFO] tft_v3.input: [DRY-RUN] click(left) @ (100, 200)
+14:53:36 [INFO] tft_v3.input: [DRY-RUN] drag(fastest) (100,200) -> (300,400)
+14:53:36 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+14:53:37 [INFO] tft_v3.capture: Capture backend: DXGI (monitor #1 1920x1080)
+14:53:37 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+14:53:37 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+14:53:37 [INFO] tft_v3.orchestrator: Hotkeys active: {'toggle_roll': 'f3', 'all_in': 'f4', 'board_flip': 'f5', 'decoy': 'f6', 'scout': 'f7', 'item_equip': 'f8', 'deploy_comp': 'f9', 'kill': 'f12'}
+14:53:37 [INFO] tft_v3.board: Decoy countdown watcher started
+14:53:37 [INFO] tft_v3.desktop: Embedded UI server listening on http://127.0.0.1:64848/
+14:53:38 [INFO] tft_v3.orchestrator: Shutting down AppOrchestrator...
+14:53:38 [INFO] tft_v3.roller: AutoRoll stopped: Thoát ứng dụng
+14:53:38 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+14:53:39 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+14:53:52 [INFO] tft_v3.capture: Capture backend: DXGI (monitor #1 1920x1080)
+14:53:52 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+14:53:52 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+14:53:52 [INFO] tft_v3.orchestrator: Hotkeys active: {'toggle_roll': 'f3', 'all_in': 'f4', 'board_flip': 'f5', 'decoy': 'f6', 'scout': 'f7', 'item_equip': 'f8', 'deploy_comp': 'f9', 'kill': 'f12'}
+14:53:52 [INFO] tft_v3.board: Decoy countdown watcher started
+14:53:53 [INFO] tft_v3.desktop: Embedded UI server listening on http://127.0.0.1:17835/
+14:57:58 [INFO] tft_v3.orchestrator: Shutting down AppOrchestrator...
+14:57:58 [INFO] tft_v3.roller: AutoRoll stopped: Thoát ứng dụng
+14:58:01 [INFO] tft_v3.capture: Capture backend: DXGI (monitor #1 1920x1080)
+14:58:02 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+14:58:02 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+14:58:02 [INFO] tft_v3.orchestrator: Hotkeys active: {'toggle_roll': 'f3', 'all_in': 'f4', 'board_flip': 'f5', 'decoy': 'f6', 'scout': 'f7', 'item_equip': 'f8', 'deploy_comp': 'f9', 'kill': 'f12'}
+14:58:02 [INFO] tft_v3.board: Decoy countdown watcher started
+14:58:02 [INFO] tft_v3.desktop: Embedded UI server listening on http://127.0.0.1:49303/
+15:01:25 [INFO] tft_v3.roller: AutoRoll started (FIXED), targets={'Jax': 3, 'Bard': 3, 'Galio': 3, 'Leona': 3, 'Nunu & Willump': 3, 'Zeri': 3, 'Vi': 3, 'Dr. Mundo': 3}
+15:01:38 [INFO] tft_v3.roller: AutoRoll stopped: Đã tắt bằng hotkey/UI
+15:20:09 [INFO] tft_v3.roller: AutoRoll started (FIXED), targets={'Jax': 3, 'Bard': 3, 'Galio': 3, 'Leona': 3, 'Nunu & Willump': 3, 'Zeri': 3, 'Vi': 3, 'Dr. Mundo': 3}
+15:20:10 [INFO] tft_v3.roller: Đã mua Nunu & Willump (ô 2, tiến độ 1/3)
+15:20:10 [INFO] tft_v3.roller: Đã mua Nunu & Willump (ô 2, tiến độ 2/3)
+15:20:11 [INFO] tft_v3.roller: Đã mua Leona (ô 2, tiến độ 1/3)
+15:20:11 [INFO] tft_v3.roller: Đã mua Leona (ô 5, tiến độ 2/3)
+15:20:11 [INFO] tft_v3.roller: Đã mua Leona (ô 5, tiến độ 3/3)
+15:20:12 [INFO] tft_v3.roller: Đã mua Jax (ô 4, tiến độ 1/3)
+15:20:12 [INFO] tft_v3.roller: Đã mua Jax (ô 4, tiến độ 2/3)
+15:20:13 [INFO] tft_v3.roller: Đã mua Jax (ô 5, tiến độ 3/3)
+15:20:14 [INFO] tft_v3.roller: Đã mua Bard (ô 4, tiến độ 1/3)
+15:20:15 [INFO] tft_v3.roller: Đã mua Nunu & Willump (ô 1, tiến độ 3/3)
+15:20:16 [INFO] tft_v3.roller: AutoRoll stopped: Đã tắt bằng hotkey/UI
+15:21:16 [INFO] tft_v3.roller: AutoRoll stopped: DỪNG KHẨN CẤP (F12)
+15:21:16 [INFO] tft_v3.roller: AutoRoll stopped: DỪNG KHẨN CẤP (F12)
+15:22:12 [INFO] tft_v3.roller: AutoRoll started (FIXED), targets={'Jax': 3, 'Bard': 3, 'Galio': 3, 'Leona': 3, 'Nunu & Willump': 3, 'Zeri': 3, 'Vi': 3, 'Dr. Mundo': 3}
+15:22:13 [INFO] tft_v3.roller: Đã mua Zeri (ô 1, tiến độ 1/3)
+15:22:13 [INFO] tft_v3.roller: Đã mua Bard (ô 5, tiến độ 2/3)
+15:22:13 [INFO] tft_v3.roller: Đã mua Bard (ô 5, tiến độ 3/3)
+15:22:15 [INFO] tft_v3.roller: Đã mua Galio (ô 1, tiến độ 1/3)
+15:22:15 [INFO] tft_v3.roller: Đã mua Galio (ô 1, tiến độ 2/3)
+15:22:44 [INFO] tft_v3.roller: Đã mua Dr. Mundo (ô 1, tiến độ 1/3)
+15:22:44 [INFO] tft_v3.roller: Đã mua Dr. Mundo (ô 1, tiến độ 2/3)
+15:23:23 [INFO] tft_v3.roller: Phím 'd' chưa đổi shop -> thử click thẳng nút Đổi lại
+15:23:23 [INFO] tft_v3.roller: Click nút Đổi lại hoạt động ổn định -> chuyển sang dùng nút Đổi lại cho phiên này
+15:23:29 [INFO] tft_v3.roller: Đã mua Galio (ô 4, tiến độ 3/3)
+15:24:48 [WARNING] tft_v3.input: Mouse move(366,1030) settled at (427,999)
+15:24:49 [WARNING] tft_v3.roller: Game không nhận lệnh roll (1/3)
+15:24:49 [WARNING] tft_v3.input: Mouse move(366,1030) settled at (388,1023)
+15:24:49 [INFO] tft_v3.roller: Đã mua Dr. Mundo (ô 1, tiến độ 3/3)
+15:25:06 [WARNING] tft_v3.input: Mouse move(976,996) settled at (937,1060)
+15:25:06 [INFO] tft_v3.roller: Đã mua Zeri (ô 3, tiến độ 2/3)
+15:25:07 [WARNING] tft_v3.input: Mouse move(976,996) settled at (983,942)
+15:25:07 [INFO] tft_v3.roller: Đã mua Zeri (ô 3, tiến độ 3/3)
+15:28:53 [INFO] tft_v3.input: [DRY-RUN] click(left) @ (100, 200)
+15:28:53 [INFO] tft_v3.input: [DRY-RUN] drag(fastest) (100,200) -> (300,400)
+15:28:53 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+15:28:53 [INFO] tft_v3.capture: Capture backend: DXGI (monitor #1 1920x1080)
+15:28:54 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+15:28:54 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+15:28:54 [INFO] tft_v3.orchestrator: Hotkeys active: {'toggle_roll': 'f3', 'all_in': 'f4', 'board_flip': 'f5', 'decoy': 'f6', 'scout': 'f7', 'item_equip': 'f8', 'deploy_comp': 'f9', 'kill': 'f12'}
+15:28:54 [INFO] tft_v3.board: Decoy countdown watcher started
+15:28:54 [INFO] tft_v3.desktop: Embedded UI server listening on http://127.0.0.1:55286/
+15:28:54 [INFO] tft_v3.orchestrator: Shutting down AppOrchestrator...
+15:28:54 [INFO] tft_v3.roller: AutoRoll stopped: Thoát ứng dụng
+15:28:55 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+15:28:55 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+15:29:08 [INFO] tft_v3.capture: Capture backend: DXGI (monitor #1 1920x1080)
+15:29:09 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+15:29:09 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+15:29:09 [INFO] tft_v3.orchestrator: Hotkeys active: {'toggle_roll': 'f3', 'all_in': 'f4', 'board_flip': 'f5', 'decoy': 'f6', 'scout': 'f7', 'item_equip': 'f8', 'deploy_comp': 'f9', 'kill': 'f12'}
+15:29:09 [INFO] tft_v3.board: Decoy countdown watcher started
+15:29:09 [INFO] tft_v3.desktop: Embedded UI server listening on http://127.0.0.1:17835/
+16:08:09 [INFO] tft_v3.roller: AutoRoll started (FIXED), targets={'Baron Nashor': 3}
+16:08:11 [INFO] tft_v3.roller: OCR ô 4 chưa khớp: 'gbron Nithere .' (score=64.0)
+16:08:12 [INFO] tft_v3.roller: OCR ô 4 chưa khớp: 'ron Nas' (score=73.7)
+16:08:12 [INFO] tft_v3.roller: OCR ô 5 chưa khớp: '|Zeri Fe' (score=72.7)
+16:08:13 [INFO] tft_v3.roller: OCR ô 5 chưa khớp: '[Rell So' (score=72.7)
+16:08:13 [INFO] tft_v3.roller: AutoRoll stopped: Đã tắt bằng hotkey/UI
+16:19:18 [INFO] tft_v3.input: [DRY-RUN] click(left) @ (100, 200)
+16:19:18 [INFO] tft_v3.input: [DRY-RUN] drag(fastest) (100,200) -> (300,400)
+16:19:18 [INFO] tft_v3.input: [DRY-RUN] press_key(d)
+16:19:19 [INFO] tft_v3.capture: Capture backend: DXGI (monitor #1 1920x1080)
+16:19:19 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+16:19:19 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+16:19:19 [INFO] tft_v3.orchestrator: Hotkeys active: {'toggle_roll': 'f3', 'all_in': 'f4', 'board_flip': 'f5', 'decoy': 'f6', 'scout': 'f7', 'item_equip': 'f8', 'deploy_comp': 'f9', 'kill': 'f12'}
+16:19:19 [INFO] tft_v3.board: Decoy countdown watcher started
+16:19:19 [INFO] tft_v3.desktop: Embedded UI server listening on http://127.0.0.1:51461/
+16:19:20 [INFO] tft_v3.orchestrator: Shutting down AppOrchestrator...
+16:19:20 [INFO] tft_v3.roller: AutoRoll stopped: Thoát ứng dụng
+16:19:21 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+16:19:21 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+16:19:22 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+16:19:35 [INFO] tft_v3.capture: Capture backend: DXGI (monitor #1 1920x1080)
+16:19:35 [INFO] tft_v3.ocr: OCR backend: native libtesseract-5.dll (v5.4.0.20240606)
+16:19:35 [INFO] tft_v3.vision.items: Loaded 49 item templates from D:\TOOL\TFT-TOOL-V3\cache\img
+16:19:35 [INFO] tft_v3.orchestrator: Hotkeys active: {'toggle_roll': 'f3', 'all_in': 'f4', 'board_flip': 'f5', 'decoy': 'f6', 'scout': 'f7', 'item_equip': 'f8', 'deploy_comp': 'f9', 'kill': 'f12'}
+16:19:35 [INFO] tft_v3.board: Decoy countdown watcher started
+16:19:36 [INFO] tft_v3.desktop: Embedded UI server listening on http://127.0.0.1:17835/
+16:46:17 [INFO] tft_v3.orchestrator: Shutting down AppOrchestrator...
+16:46:17 [INFO] tft_v3.roller: AutoRoll stopped: Thoát ứng dụng

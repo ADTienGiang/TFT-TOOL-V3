@@ -1,0 +1,264 @@
+dry_run: false
+base_resolution:
+- 1920
+- 1080
+monitor: auto
+require_game_focus: true
+game_window_titles:
+- TFT
+- Đấu Trường Chân Lý
+- League of Legends (TM) Client
+- League of Legends
+- Teamfight Tactics
+keys:
+  roll: d
+  level: f
+  home: space
+  toggle_roll: f3
+  all_in: f4
+  board_flip: f5
+  decoy: f6
+  scout: f7
+  item_equip: f8
+  deploy_comp: f9
+  kill: f12
+timing:
+  after_buy: 0.05
+  after_roll: 0.4
+  loop_idle: 0.16
+  shop_settle_frames: 2
+  shop_still_sec: 0.015
+  roll_gap: 0.21
+  roll_probe: 0.35
+  roll_ignored_stop: 3
+  click:
+    settle: 0.005
+    hover: 0.016
+    hold: 0.02
+    after: 0.006
+  drag_mode: human
+  drag_verify: true
+ocr:
+  tesseract_cmd: auto
+  match_threshold: 74
+  prefer_native_dll: true
+strategy:
+  econ: fixed
+  min_gold: 10
+  interest_cap: 50
+  max_rolls: 120
+  level_to: 9
+  max_waits: 50
+  roll_gate: {}
+  active_comp_id: ''
+overlay:
+  enabled: true
+  position: top-left
+  opacity: 0.88
+  compact: false
+regions:
+  shop_names:
+  - - 487
+    - 1045
+    - 140
+    - 28
+  - - 688
+    - 1045
+    - 140
+    - 28
+  - - 889
+    - 1045
+    - 140
+    - 28
+  - - 1090
+    - 1045
+    - 140
+    - 28
+  - - 1291
+    - 1045
+    - 140
+    - 28
+  gold:
+  - 951
+  - 883
+  - 60
+  - 28
+  level:
+  - 316
+  - 886
+  - 32
+  - 26
+  timer:
+  - 1136
+  - 5
+  - 32
+  - 24
+  stage:
+  - 767
+  - 5
+  - 65
+  - 26
+  items:
+  - 14
+  - 264
+  - 42
+  - 524
+click_points:
+- - 574
+  - 996
+- - 775
+  - 996
+- - 976
+  - 996
+- - 1177
+  - 996
+- - 1378
+  - 996
+refresh_point:
+- 366
+- 1030
+xp_point:
+- 366
+- 954
+board:
+  rows:
+  - - - 564
+      - 445
+    - - 1249
+      - 443
+  - - - 603
+      - 515
+    - - 1321
+      - 515
+  - - - 533
+      - 593
+    - - 1271
+      - 593
+  - - - 578
+      - 668
+    - - 1346
+      - 667
+  bench:
+  - - 429
+    - 800
+  - - 1368
+    - 799
+scout:
+  band:
+  - 1829
+  - 132
+  - 24
+  - 720
+  slots: 7
+  dwell_sec: 0.24
+  capture_screenshots: true
+  return_home: true
+decoy:
+  pairs:
+  - - - 3
+      - 0
+    - - 3
+      - 6
+  finish_before: 2
+  auto_watch: false
+  verify: true
+item_equip:
+  slot_count: 10
+  match_threshold: 0.62
+  auto_combine: true
+champions:
+  Elise: 1
+  Gnar: 1
+  Katarina: 1
+  Kayn: 1
+  Kennen: 1
+  Kobuko: 1
+  Lillia: 1
+  Neeko: 1
+  Olaf: 1
+  Sett: 1
+  Taric: 1
+  Varus: 1
+  Yunara: 1
+  Ziggs: 1
+  Zoe: 1
+  Annie: 2
+  Ashe: 2
+  Camille: 2
+  Ezreal: 2
+  Gragas: 2
+  Illaoi: 2
+  Jax: 2
+  Karthus: 2
+  Lucian: 2
+  Lulu: 2
+  Lux: 2
+  Nasus: 2
+  Qiyana: 2
+  Renata Glasc: 2
+  Renekton: 2
+  Samira: 2
+  Seraphine: 2
+  Tristana: 2
+  Amumu: 3
+  Bard: 3
+  Braum: 3
+  Briar: 3
+  Draven: 3
+  Ekko: 3
+  Evelynn: 3
+  Galio: 3
+  K'Sante: 3
+  Kai'Sa: 3
+  Malzahar: 3
+  Senna: 3
+  Swain: 3
+  Syndra: 3
+  Tibbers: 3
+  Viego: 3
+  Ahri: 4
+  Alistar: 4
+  Alune: 4
+  Aurora: 4
+  Garen: 4
+  Graves: 4
+  Jhin: 4
+  Jinx: 4
+  Kayle: 4
+  Leona: 4
+  Locke: 4
+  Mel: 4
+  Ngộ Không: 4
+  Shyvana: 4
+  Thresh: 4
+  Vayne: 4
+  Xayah: 4
+  Yasuo: 4
+  Yone: 4
+  Yorick: 4
+  Yuumi: 4
+  Zac: 4
+  Akali: 5
+  Aphelios: 5
+  Dr. Mundo: 5
+  Gwen: 5
+  Janna: 5
+  Lee Sin: 5
+  Miss Fortune: 5
+  Mordekaiser: 5
+  Nidalee: 5
+  Nunu & Willump: 5
+  Pyke: 5
+  Rell: 5
+  Taliyah: 5
+  Teemo: 5
+  Twisted Fate: 5
+  Vi: 5
+  Vladimir: 5
+  Zeri: 5
+  Baron Nashor: 7
+  Rakan: 7
+  Smeech: 7
+  Sona: 7
+targets:
+  Baron Nashor: 3

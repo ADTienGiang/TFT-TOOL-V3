@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TFT Tool V3 — Full Local Suite</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Status Header -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark">V3</div>
+        <div>
+          <div class="brand-title">TFT TOOL V3</div>
+          <div class="brand-sub" id="patchBadge">Local Full Suite</div>
+        </div>
+      </div>
+
+      <div class="hud-pills">
+        <div class="pill status-pill">
+          <span class="dot" id="statusDot"></span>
+          <span id="statusText">Sẵn sàng</span>
+        </div>
+        <div class="pill"><span>Vàng</span><strong id="hudGold">--</strong></div>
+        <div class="pill"><span>Cấp</span><strong id="hudLevel">--</strong></div>
+        <div class="pill"><span>Vòng</span><strong id="hudStage">--</strong></div>
+        <div class="pill"><span>Roll</span><strong id="hudRolls">0</strong></div>
+      </div>
+
+      <div class="top-actions">
+        <label class="toggle-chip" title="Chế độ chạy thử: chỉ log, không gửi chuột/phím">
+          <input type="checkbox" id="chkDryRun" />
+          <span>Dry-Run</span>
+        </label>
+        <label class="toggle-chip" title="Bật/tắt thanh trạng thái nổi trên game">
+          <input type="checkbox" id="chkOverlayTop" checked />
+          <span>Overlay</span>
+        </label>
+        <button class="btn btn-danger" id="btnKill">Dừng (F12)</button>
+      </div>
+    </header>
+
+    <div class="workspace">
+      <!-- Sidebar Navigation -->
+      <nav class="sidebar">
+        <button class="nav-btn active" data-tab="roll">
+          <span class="nav-label">Auto Roll</span>
+          <span class="kbd" id="kbdRoll">F3</span>
+        </button>
+        <button class="nav-btn" data-tab="comps">
+          <span class="nav-label">Đội Hình (Comps)</span>
+          <span class="kbd" id="kbdDeploy">F9</span>
+        </button>
+        <button class="nav-btn" data-tab="tactics">
+          <span class="nav-label">Đảo Bài · Nhử · Scout</span>
+          <span class="kbd" id="kbdFlip">F5</span>
+        </button>
+        <button class="nav-btn" data-tab="items">
+          <span class="nav-label">Trang Bị &amp; Lắp Đồ</span>
+          <span class="kbd" id="kbdEquip">F8</span>
+        </button>
+        <button class="nav-btn" data-tab="library">
+          <span class="nav-label">Thư Viện Mùa</span>
+          <span class="kbd">DATA</span>
+        </button>
+        <button class="nav-btn" data-tab="calib">
+          <span class="nav-label">Hiệu Chỉnh &amp; Phím</span>
+          <span class="kbd">CFG</span>
+        </button>
+        <button class="nav-btn" data-tab="logs">
+          <span class="nav-label">Nhật Ký &amp; Hệ Thống</span>
+          <span class="kbd">LOG</span>
+        </button>
+      </nav>
+
+      <!-- Main Tab Panels -->
+      <main class="content">
+        <!-- TAB 1: AUTO ROLL -->
+        <section class="panel active" id="tab-roll">
+          <div class="panel-head">
+            <div>
+              <h2>Auto Roll &amp; Mục Tiêu Tướng</h2>
+              <p class="muted">Đọc 5 ô shop bằng native Tesseract DLL, tự mua tướng mục tiêu, giữ lợi tức hoặc xả tiền All-In.</p>
+            </div>
+            <div class="btn-row">
+              <button class="btn btn-primary" id="btnToggleRoll">Bật Auto Roll (F3)</button>
+              <button class="btn btn-amber" id="btnAllIn">All-In Ngay (F4)</button>
+              <button class="btn btn-ghost" id="btnTestShop">Đọc Thử Shop</button>
+              <button class="btn btn-ghost" id="btnResetMatch">Ván Mới</button>
+            </div>
+          </div>
+
+          <!-- Live 5-slot shop strip -->
+          <div class="card">
+            <div class="card-title">Cửa Hàng Đang Đọc (5 ô)</div>
+            <div class="shop-strip" id="shopStrip">
+              <div class="shop-slot empty">Ô 1: --</div>
+              <div class="shop-slot empty">Ô 2: --</div>
+              <div class="shop-slot empty">Ô 3: --</div>
+              <div class="shop-slot empty">Ô 4: --</div>
+              <div class="shop-slot empty">Ô 5: --</div>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <!-- Strategy settings -->
+            <div class="card">
+              <div class="card-title">Chiến Lược Kinh Tế &amp; Lên Cấp</div>
+              <div class="form-grid">
+                <label>
+                  <span>Chế độ Econ</span>
+                  <select id="selEcon">
+                    <option value="fixed">Fixed (Giữ trên vàng tối thiểu)</option>
+                    <option value="slow_roll">Slow Roll (Giữ mốc lợi tức 50g)</option>
+                    <option value="all_in">All-In (Xả sạch vàng)</option>
+                  </select>
+                </label>
+                <label>
+                  <span>Vàng tối thiểu (min_gold)</span>
+                  <input type="number" id="inpMinGold" min="0" max="200" value="10" />
+                </label>
+                <label>
+                  <span>Mốc lợi tức (interest_cap)</span>
+                  <input type="number" id="inpInterestCap" min="10" max="100" value="50" />
+                </label>
+                <label>
+                  <span>Lên cấp trước khi roll (level_to)</span>
+                  <input type="number" id="inpLevelTo" min="0" max="10" value="0" />
+                </label>
+                <label>
+                  <span>Giới hạn lượt roll (max_rolls)</span>
+                  <input type="number" id="inpMaxRolls" min="1" max="500" value="120" />
+                </label>
+                <label>
+                  <span>Khóa Roll 4g từ cấp / 5g từ cấp</span>
+                  <div class="inline-2">
+                    <input type="number" id="inpGate4" min="0" max="10" placeholder="4g (vd 8)" />
+                    <input type="number" id="inpGate5" min="0" max="10" placeholder="5g (vd 9)" />
+                  </div>
+                </label>
+              </div>
+              <div class="card-foot">
+                <button class="btn btn-primary btn-sm" id="btnSaveStrategy">Lưu Chiến Lược</button>
+              </div>
+            </div>
+
+            <!-- Active Targets -->
+            <div class="card">
+              <div class="card-title-row">
+                <span class="card-title">Mục Tiêu Đang Săn</span>
+                <button class="btn btn-ghost btn-xs" id="btnClearTargets">Xóa Hết</button>
+              </div>
+              <div class="targets-list" id="targetsList"></div>
+            </div>
+          </div>
+
+          <!-- Champion Picker -->
+          <div class="card">
+            <div class="card-title-row">
+              <span class="card-title">Chọn Tướng Vào Danh Sách Săn (Click để thêm)</span>
+              <div class="filter-row">
+                <input type="text" id="inpChampSearch" placeholder="Tìm tên tướng..." class="search-input" />
+                <div class="cost-filters" id="costFilters">
+                  <button class="chip active" data-cost="all">Tất cả</button>
+                  <button class="chip cost-1" data-cost="1">1g</button>
+                  <button class="chip cost-2" data-cost="2">2g</button>
+                  <button class="chip cost-3" data-cost="3">3g</button>
+                  <button class="chip cost-4" data-cost="4">4g</button>
+                  <button class="chip cost-5" data-cost="5">5g</button>
+                  <button class="chip cost-7" data-cost="7">7g</button>
+                </div>
+              </div>
+            </div>
+            <div class="champ-grid" id="champGrid"></div>
+          </div>
+        </section>
+
+        <!-- TAB 2: TEAM BUILDER / COMPS -->
+        <section class="panel" id="tab-comps">
+          <div class="panel-head">
+            <div>
+              <h2>Đội Hình &amp; Comp Roll (Team Builder)</h2>
+              <p class="muted">Xếp vị trí 4×7, gán đồ ưu tiên (BIS) cho từng tướng, đồng bộ sang Auto Roll, Xếp Bài (F9) và Auto Lắp Đồ (F8).</p>
+            </div>
+            <div class="btn-row">
+              <button class="btn btn-primary" id="btnApplyComp">Áp Dụng Sang Auto Roll</button>
+              <button class="btn btn-emerald" id="btnDeployComp">Xếp Bài Ngay (F9)</button>
+              <button class="btn btn-amber" id="btnEquipComp">Lắp Đồ Comp (F8)</button>
+            </div>
+          </div>
+
+          <div class="comp-layout">
+            <!-- Saved Comps List -->
+            <div class="card comp-list-card">
+              <div class="card-title-row">
+                <span class="card-title">Danh Sách Đội Hình</span>
+                <button class="btn btn-primary btn-xs" id="btnNewComp">+ Tạo Mới</button>
+              </div>
+              <div id="compList" class="comp-list"></div>
+            </div>
+
+            <!-- Active Comp Editor -->
+            <div class="card comp-editor-card">
+              <div class="form-grid cols-4">
+                <label>
+                  <span>Tên đội hình</span>
+                  <input type="text" id="compName" />
+                </label>
+                <label>
+                  <span>Lối chơi</span>
+                  <select id="compPlaystyle">
+                    <option value="fast8">Fast 8</option>
+                    <option value="fast9">Fast 9</option>
+                    <option value="reroll">Slow Roll</option>
+                    <option value="standard">Standard</option>
+                  </select>
+                </label>
+                <label>
+                  <span>Cấp mục tiêu</span>
+                  <input type="number" id="compLevel" min="4" max="10" value="8" />
+                </label>
+                <label>
+                  <span>Vàng sàn</span>
+                  <input type="number" id="compMinGold" min="0" max="80" value="10" />
+                </label>
+              </div>
+              <label class="full-w">
+                <span>Ghi chú vận hành</span>
+                <input type="text" id="compNotes" placeholder="VD: Lên 8 ở 4-2, ưu tiên đồ cho Carry chính..." />
+              </label>
+
+              <div class="card-title" style="margin-top:12px">Bàn Cờ Lục Giác 4×7 (Click vào ô để đặt/sửa tướng &amp; đồ)</div>
+              <div class="hex-board" id="compHexBoard"></div>
+
+              <!-- Selected Hex Inspector -->
+              <div class="hex-inspector" id="hexInspector">
+                <div class="muted">Click vào một ô trên bàn cờ 4×7 phía trên để gán tướng và trang bị BIS.</div>
+              </div>
+
+              <div class="card-foot">
+                <button class="btn btn-primary btn-sm" id="btnSaveComp">Lưu Đội Hình</button>
+                <button class="btn btn-danger btn-sm" id="btnDeleteComp">Xóa Đội Hình</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB 3: BOARD FLIP / DECOY / SCOUT -->
+        <section class="panel" id="tab-tactics">
+          <div class="panel-head">
+            <div>
+              <h2>Đảo Bài · Nhử Vị Trí (Decoy) · Scout 7 Nhà</h2>
+              <p class="muted">Thao tác tốc độ cao bằng Win32 SendInput scan-code và nội suy lưới lục giác chuẩn xác.</p>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <!-- Board Flip -->
+            <div class="card">
+              <div class="card-title">Đảo Bài Trái ⇄ Phải (Board Flip · F5)</div>
+              <p class="muted small">Tự quét ô có tướng trên bàn 4×7 và lật gương toàn bộ sang phía đối diện (cột giữa giữ nguyên).</p>
+              <div class="form-grid">
+                <label>
+                  <span>Tốc độ kéo thả</span>
+                  <select id="selDragMode">
+                    <option value="human">Human (~64ms/lượt, ổn định cao)</option>
+                    <option value="fastest">Fastest (~38ms/lượt, siêu nhanh)</option>
+                  </select>
+                </label>
+                <label class="checkbox-row">
+                  <input type="checkbox" id="chkDragVerify" checked />
+                  <span>Kiểm tra sau khi kéo và kéo bù nếu hụt</span>
+                </label>
+              </div>
+              <div class="btn-row" style="margin-top:12px">
+                <button class="btn btn-primary" id="btnFlipBoard">Đảo Bài Thông Minh (F5)</button>
+                <button class="btn btn-ghost" id="btnFlipForce">Đảo Toàn Bộ 12 Cặp</button>
+                <button class="btn btn-ghost btn-sm" id="btnSaveFlipCfg">Lưu</button>
+              </div>
+            </div>
+
+            <!-- Decoy -->
+            <div class="card">
+              <div class="card-title">Nhử Vị Trí Cuối Giây (Decoy · F6)</div>
+              <p class="muted small">Chọn 2 ô muốn đổi chỗ nhanh (VD Carry góc 3,0 ⇄ 3,6). Có thể tự đổi khi đồng hồ còn 1-2 giây.</p>
+              <div class="form-grid">
+                <label>
+                  <span>Tự đổi khi đồng hồ còn ≤ (giây)</span>
+                  <input type="number" id="inpDecoySec" min="0" max="15" value="2" />
+                </label>
+                <label class="checkbox-row">
+                  <input type="checkbox" id="chkDecoyWatch" />
+                  <span>Tự canh đồng hồ cuối round</span>
+                </label>
+              </div>
+              <div class="decoy-pairs" id="decoyPairsList"></div>
+              <div class="inline-add-pair">
+                <input type="text" id="inpPairA" value="3,0" placeholder="row,col (vd 3,0)" />
+                <span>⇄</span>
+                <input type="text" id="inpPairB" value="3,6" placeholder="row,col (vd 3,6)" />
+                <button class="btn btn-ghost btn-sm" id="btnAddDecoyPair">+ Thêm Cặp</button>
+              </div>
+              <div class="btn-row" style="margin-top:12px">
+                <button class="btn btn-amber" id="btnRunDecoy">Thực Hiện Decoy (F6)</button>
+                <button class="btn btn-primary btn-sm" id="btnSaveDecoy">Lưu Cài Đặt Decoy</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Scout -->
+          <div class="card">
+            <div class="card-title-row">
+              <div>
+                <span class="card-title">Scout Nhanh 7 Đối Thủ (F7)</span>
+                <span class="muted small" style="margin-left:10px">Quét cột người chơi bên phải, phân tích hướng xếp carry và tự bấm Space về nhà.</span>
+              </div>
+              <div class="btn-row">
+                <label class="inline-lbl">Dừng (s): <input type="number" id="inpScoutDwell" step="0.02" min="0.08" max="1.0" value="0.24" style="width:68px" /></label>
+                <button class="btn btn-ghost btn-sm" id="btnSaveScout">Lưu</button>
+                <button class="btn btn-primary" id="btnRunScout">Chạy Scout Ngay (F7)</button>
+              </div>
+            </div>
+            <div class="scout-grid" id="scoutGrid">
+              <div class="muted">Chưa có dữ liệu Scout. Bấm F7 trong game hoặc bấm "Chạy Scout Ngay" để quét 7 nhà.</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB 4: ITEMS & AUTO EQUIP -->
+        <section class="panel" id="tab-items">
+          <div class="panel-head">
+            <div>
+              <h2>Nhận Diện Trang Bị &amp; Auto Lắp Đồ (F8)</h2>
+              <p class="muted">Nhận diện mảnh đồ cột bên trái bằng Template Matching + HSV, đối chiếu đồ ưu tiên của Đội Hình đang chọn để ghép &amp; kéo thả tự động.</p>
+            </div>
+            <div class="btn-row">
+              <button class="btn btn-ghost" id="btnScanItems">Quét Cột Đồ Live</button>
+              <button class="btn btn-emerald" id="btnEquipNow">Auto Ghép &amp; Lắp Đồ (F8)</button>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="card">
+              <div class="card-title">Mảnh / Trang Bị Đang Thấy Ở Cột Trái</div>
+              <div id="detectedItemsBox" class="detected-items-list">
+                <div class="muted">Bấm "Quét Cột Đồ Live" để kiểm tra nhận diện trên màn hình game.</div>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card-title">Kế Hoạch Ghép &amp; Lắp Theo Đội Hình Đang Chọn</div>
+              <div id="craftPlanBox" class="craft-plan-list">
+                <div class="muted">Chọn 1 đội hình ở tab Đội Hình và quét cột đồ để xem kế hoạch ghép.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-title-row">
+              <span class="card-title">Bảng Công Thức Ghép 39 Trang Bị (Click 1 mảnh cơ bản để lọc)</span>
+              <button class="btn btn-ghost btn-xs" id="btnResetRecipeFilter">Hiện tất cả</button>
+            </div>
+            <div class="comp-bar" id="componentBar"></div>
+            <div class="recipes-grid" id="recipesGrid"></div>
+          </div>
+        </section>
+
+        <!-- TAB 5: LIBRARY -->
+        <section class="panel" id="tab-library">
+          <div class="panel-head">
+            <div>
+              <h2>Thư Viện Dữ Liệu Mùa Giải</h2>
+              <p class="muted" id="libMeta">Đang nạp từ cache cục bộ...</p>
+            </div>
+            <div class="btn-row">
+              <button class="btn btn-primary" id="btnSyncDDragon">Đồng Bộ Mùa Mới (Riot Data Dragon)</button>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-title-row">
+              <div class="btn-row" id="libSubTabs">
+                <button class="chip active" data-lib="champions">Tướng</button>
+                <button class="chip" data-lib="traits">Tộc / Hệ</button>
+                <button class="chip" data-lib="items">Trang Bị</button>
+                <button class="chip" data-lib="augments">Lõi Nâng Cấp</button>
+              </div>
+              <input type="text" id="inpLibSearch" class="search-input" placeholder="Tìm trong thư viện..." />
+            </div>
+            <div class="lib-grid" id="libGrid"></div>
+          </div>
+        </section>
+
+        <!-- TAB 6: CALIBRATION & HOTKEYS -->
+        <section class="panel" id="tab-calib">
+          <div class="panel-head">
+            <div>
+              <h2>Hiệu Chỉnh Tọa Độ · Timing · Phím Tắt</h2>
+              <p class="muted">Tọa độ gốc 1920×1080 tự co giãn theo mọi độ phân giải. Mở Calibrator Trực Quan khi đang vào trận (Borderless).</p>
+            </div>
+            <div class="btn-row">
+              <button class="btn btn-primary" id="btnOpenCalibrator">Mở Calibrator Trực Quan</button>
+              <button class="btn btn-amber" id="btnAutoCalib">Auto-Calibrate HUD</button>
+              <button class="btn btn-ghost" id="btnTestOcr">Test OCR Live</button>
+              <button class="btn btn-danger" id="btnResetCalib">Khôi Phục Mặc Định</button>
+            </div>
+          </div>
+
+          <div class="card" id="ocrTestBanner" style="display:none"></div>
+
+          <div class="grid-2">
+            <!-- General & Timing -->
+            <div class="card">
+              <div class="card-title">Hiển Thị · Focus · Timing</div>
+              <div class="form-grid">
+                <label>
+                  <span>Màn hình chạy game</span>
+                  <select id="selMonitor"></select>
+                </label>
+                <label>
+                  <span>Vị trí Overlay</span>
+                  <select id="selOverlayPos">
+                    <option value="top-left">Góc Trên Trái</option>
+                    <option value="top-right">Góc Trên Phải</option>
+                    <option value="bottom-left">Góc Dưới Trái</option>
+                    <option value="bottom-right">Góc Dưới Phải</option>
+                  </select>
+                </label>
+                <label>
+                  <span>Độ mờ Overlay (0.4 - 1.0)</span>
+                  <input type="number" id="inpOverlayOpacity" step="0.05" min="0.4" max="1.0" value="0.88" />
+                </label>
+                <label>
+                  <span>Ngưỡng khớp tên OCR (40-100)</span>
+                  <input type="number" id="inpOcrThresh" min="40" max="100" value="78" />
+                </label>
+                <label>
+                  <span>Khoảng cách 2 lần Roll (roll_gap, s)</span>
+                  <input type="number" id="inpRollGap" step="0.01" min="0.10" max="1.0" value="0.21" />
+                </label>
+                <label>
+                  <span>Chờ sau khi mua (after_buy, s)</span>
+                  <input type="number" id="inpAfterBuy" step="0.01" min="0.01" max="0.5" value="0.05" />
+                </label>
+                <label class="checkbox-row">
+                  <input type="checkbox" id="chkFocus" checked />
+                  <span>Chỉ gửi chuột/phím khi cửa sổ TFT đang focus</span>
+                </label>
+                <label class="checkbox-row">
+                  <input type="checkbox" id="chkCompactOverlay" />
+                  <span>Overlay thu gọn (ẩn dòng gợi ý phím)</span>
+                </label>
+              </div>
+              <div class="card-foot">
+                <button class="btn btn-primary btn-sm" id="btnSaveGeneral">Lưu Cài Đặt Chung</button>
+              </div>
+            </div>
+
+            <!-- Hotkeys -->
+            <div class="card">
+              <div class="card-title">Bảng Phím Tắt Toàn Hệ Thống</div>
+              <div class="form-grid" id="hotkeyGrid">
+                <label><span>Phím Roll trong game</span><input type="text" data-key="roll" /></label>
+                <label><span>Phím Lên Cấp trong game</span><input type="text" data-key="level" /></label>
+                <label><span>Phím Về Sân Nhà</span><input type="text" data-key="home" /></label>
+                <label><span>Bật/Tắt Auto Roll</span><input type="text" data-key="toggle_roll" /></label>
+                <label><span>All-In Roll</span><input type="text" data-key="all_in" /></label>
+                <label><span>Đảo Bài (Board Flip)</span><input type="text" data-key="board_flip" /></label>
+                <label><span>Đổi Chỗ Nhử (Decoy)</span><input type="text" data-key="decoy" /></label>
+                <label><span>Scout 7 Nhà</span><input type="text" data-key="scout" /></label>
+                <label><span>Auto Ghép &amp; Lắp Đồ</span><input type="text" data-key="item_equip" /></label>
+                <label><span>Xếp Đội Hình</span><input type="text" data-key="deploy_comp" /></label>
+                <label><span>Dừng Khẩn Cấp (Kill)</span><input type="text" data-key="kill" /></label>
+              </div>
+              <div class="card-foot">
+                <button class="btn btn-primary btn-sm" id="btnSaveHotkeys">Áp Dụng Phím Tắt</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB 7: LOGS & DIAGNOSTICS -->
+        <section class="panel" id="tab-logs">
+          <div class="panel-head">
+            <div>
+              <h2>Nhật Ký Vận Hành &amp; Chẩn Đoán Hệ Thống</h2>
+              <p class="muted">Theo dõi trực tiếp backend DXGI, native Tesseract DLL, độ phân giải và toàn bộ sự kiện tự động.</p>
+            </div>
+            <div class="btn-row">
+              <button class="btn btn-ghost btn-sm" id="btnRefreshDiag">Làm Mới</button>
+              <button class="btn btn-danger btn-sm" id="btnClearLogs">Xóa Log</button>
+            </div>
+          </div>
+
+          <div class="diag-grid" id="diagGrid"></div>
+
+          <div class="card">
+            <div class="card-title-row">
+              <span class="card-title">Log Trực Tiếp</span>
+              <select id="selLogLevel" style="width:130px">
+                <option value="ALL">Tất cả</option>
+                <option value="INFO">INFO</option>
+                <option value="WARNING">WARNING</option>
+                <option value="ERROR">ERROR</option>
+              </select>
+            </div>
+            <div class="log-console" id="logConsole"></div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <div class="toast-wrap" id="toastWrap"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
